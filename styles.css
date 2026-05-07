@@ -1,0 +1,138 @@
+#main, #secret {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background: var(--content-bg);
+}
+
+:root {
+    --bg-color: #C9BEFF;
+    --text-color: #2f3a52;
+    --content-bg: #d1dbeb;
+    --sidebar-bg: #9eb6db;
+    --button-color: #2f3a52;
+    --hover-color: #5C3E94;
+}
+
+body.darkmode {
+    --bg-color: #5C3E94;
+    --text-color: #ffffff;
+    --content-bg: #2c3e50;
+    --sidebar-bg: #1f385e;
+    --button-color: #ffffff;
+    --hover-color: #C9BEFF;
+}
+
+body {
+    background: none;
+    border: none;
+    padding: 0px;
+    font: inherit;
+    cursor: pointer;
+    color: var(--text-color);
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.setings-button {
+    display:block;
+    background: none;
+    border: none;
+    padding: 10px 0px;
+    font: inherit;
+    cursor: pointer;
+    color: var(--text-color);
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 20px;
+    outline: inherit;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    width: 160px;
+    background-color: var(--sidebar-bg);
+}
+
+.sidebar button {
+    background: none;
+    border: none;
+    padding: 10px 0;
+    font: inherit;
+    cursor: pointer;
+    outline: inherit;
+    font-size: 32px;
+    display: block;
+    width: 100%;
+    text-align: left;
+    transition: all 0.3s ease-in-out;
+    color: var(--text-color);
+}
+
+.sidebar button:hover {
+    font-size: 40px;
+    color: var(--hover-color);
+}
+
+button.theme-toggle {
+    display:block;
+    background: none;
+    border: none;
+    padding: 10px 0px;
+    font: inherit;
+    cursor: pointer;
+    color: var(--text-color);
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 20px;
+    outline: inherit;
+}
+
+.content {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: var(--content-bg);
+    min-height: 100vh;
+    transition: background-color 0.3s;
+}
+
+.gamelist-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.gamelist-item {
+    background-color: var(--sidebar-bg);
+    border: 1px solid var(--text-color);
+    padding: 20px;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.page {
+    display: none;
+}
+
+.page-active {
+    display: block;
+}
+
+canvas {
+    max-width: 100%;
+    height: auto; /* Maintains aspect ratio */
+    display: block;
+}
