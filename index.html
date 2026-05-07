@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pregame</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script> 
+</head>
+<body>
+    
+    <div id="main">
+        <div class="noscroll">
+            <div class="sidebar">
+                <button onclick="navigate('home')">Home</button>
+                <button onclick="navigate('notes')">Notes</button>
+                <button onclick="navigate('todo')">To-Do</button>
+                <button onclick="navigate('lofi')">Lofi</button>
+                <button onclick="navigate('settings')">Settings</button>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div id="home" class="page" style="display: block;">
+                <h1>Home</h1>
+            </div>
+            
+            <div id="notes" class="page" style="display: none;">
+                <h1>Notes</h1>
+                
+                <button>New Note</button>
+            </div>
+            
+            <div id="todo" class="page" style="display: none;">
+                <h1>To-Do</h1>
+                
+                <button>New To-Do</button>
+            </div>
+            
+            <div id="lofi" class="page" style="display: none;">
+                <h1>Lofi</h1>
+            </div>
+            
+            <div id="settings" class="page" style="display: none;">
+                <h1>Settings</h1>
+                <button class="theme-toggle">Dark Mode</button>
+                <button class="settings-button" onclick="navigate('secret')">Secret</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Seceret Section -->
+    
+    <div id="secret" style="display:none;">
+        <div class="sidebar">
+            <button onclick="navigate('secrethome')">Home</button>
+            <button onclick="navigate('secretgames')">Games</button>
+            <button onclick="navigate('secretchat')">Chat</button>
+            <button onclick="navigate('secretsettings')">Settings</button>
+        </div>
+        
+        <div class="content">
+            <div id="secrethome" class="page" style="display:none;">
+                <h1>Home</h1>
+            </div>
+            
+            <div id="secretgames" class="page" style="display:none;">
+                <h1>Games</h1>
+                
+                <div class="gamelist-container">
+                    <div class="grid-item"><a href=""></a></div>
+                
+                </div>
+                
+            </div>
+            
+            <div id="secretchat" class="page" style="display:none;">
+                <h1>Chat</h1>
+            </div>
+            <div id="secretsettings" class="page" style="display: none;">
+                <h1>Settings</h1>
+                <button class="theme-toggle">Dark Mode</button>
+                <button class="settings-button" onclick="navigate('main')">Go Back</button>
+            </div>
+        </div>
+    </div>
+    
+    <!--Games-->
+    <script id="asteroid" src="asteroids.js"></script>
+    
+</body>      
+</html>
